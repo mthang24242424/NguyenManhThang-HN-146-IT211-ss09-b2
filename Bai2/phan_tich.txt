@@ -1,0 +1,3 @@
+- INFO: Dùng cho trường hợp áp dụng mã thành công.
+- WARN: Dùng cho lỗi nghiệp vụ do người dùng như mã hết hạn hoặc nhập sai.
+- ERROR: Dùng cho lỗi hệ thống nghiêm trọng như mất kết nối database.
